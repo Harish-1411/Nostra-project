@@ -10,7 +10,7 @@ This project provides a stylish shopping experience with product browsing, filte
 🔗 Add your GitHub Pages link here
 
 ```
-https://your-username.github.io/nostra-project/
+https://harish-1411.github.io/Nostra-project/
 ```
 
 ---
