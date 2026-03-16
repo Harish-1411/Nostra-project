@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nostra Store - Collection</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Nostra</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collection.html" class="nav-link active">Collection</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="cartButton">
+          <span class="icon-cart"></span>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container section-header">
+      <h1>All Products</h1>
+      <p>Browse our full selection of curated pieces.</p>
+    </div>
+
+    <div class="container filters">
+      <div class="filter-group">
+        <label for="searchInput">Search</label>
+        <input type="text" id="searchInput" placeholder="Search products..." />
+      </div>
+      <div class="filter-group">
+        <label for="categorySelect">Category</label>
+        <select id="categorySelect">
+          <option value="all">All</option>
+          <option value="men">Men</option>
+          <option value="women">Women</option>
+          <option value="accessories">Accessories</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="sortSelect">Sort by</label>
+        <select id="sortSelect">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="container product-grid" id="collectionGrid">
+      <!-- Filled by collection.js -->
+    </div>
+  </main>
+
+  <!-- Product Modal -->
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body">
+        <div class="modal-image">
+          <img id="modalImage" src="" alt="Product" />
+        </div>
+        <div class="modal-info">
+          <h2 id="modalTitle"></h2>
+          <p class="modal-price" id="modalPrice"></p>
+          <p class="modal-description" id="modalDescription"></p>
+          <p class="modal-meta">
+            <span id="modalCategory"></span> ·
+            <span id="modalTagline"></span>
+          </p>
+          <button class="btn btn-primary" id="modalAddToCart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h3 class="footer-logo">Nostra</h3>
+        <p>Modern fashion, crafted for everyday comfort and style.</p>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-column">
+          <h4>Shop</h4>
+          <a href="collection.html">Men</a>
+          <a href="collection.html">Women</a>
+          <a href="collection.html">Accessories</a>
+        </div>
+        <div class="footer-column">
+          <h4>Support</h4>
+          <a href="contact.html">Contact</a>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+        </div>
+        <div class="footer-column">
+          <h4>Follow</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+      <p class="footer-bottom">
+        © <span id="year"></span> Nostra. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="product.js"></script>
+  <script src="collection.js"></script>
+</body>
+</html>

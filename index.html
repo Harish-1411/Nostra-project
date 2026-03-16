@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nostra Store - Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Nostra</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="collection.html" class="nav-link">Collection</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="cartButton">
+          <span class="icon-cart"></span>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">New Collection</p>
+          <h1>Elevate Your Everyday Style</h1>
+          <p class="hero-subtitle">
+            Discover timeless essentials and bold statement pieces, curated for the modern you.
+          </p>
+          <div class="hero-actions">
+            <a href="collection.html" class="btn btn-primary">Shop Collection</a>
+            <a href="#featured" class="btn btn-outline">View Featured</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="./image/hero-main.jpg" alt="Fashion collection" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="highlights">
+      <div class="container highlights-inner">
+        <div class="highlight-card">
+          <h3>Free Shipping</h3>
+          <p>On all orders over $50, anywhere in the country.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Secure Payments</h3>
+          <p>Trusted payment gateways and 256-bit encryption.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Easy Returns</h3>
+          <p>30-day hassle-free returns on all products.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section" id="featured">
+      <div class="container section-header">
+        <h2>Featured Products</h2>
+        <p>Handpicked styles trending this season.</p>
+      </div>
+      <div class="container product-grid" id="featuredProducts">
+        <!-- Filled by script.js -->
+      </div>
+      <div class="container section-footer">
+        <a href="collection.html" class="link">View full collection</a>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section section-alt">
+      <div class="container newsletter">
+        <div>
+          <h2>Stay in the Loop</h2>
+          <p>Sign up to receive updates on new drops, offers, and more.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <h3 class="footer-logo">Nostra</h3>
+        <p>Modern fashion, crafted for everyday comfort and style.</p>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-column">
+          <h4>Shop</h4>
+          <a href="collection.html">Men</a>
+          <a href="collection.html">Women</a>
+          <a href="collection.html">Accessories</a>
+        </div>
+        <div class="footer-column">
+          <h4>Support</h4>
+          <a href="contact.html">Contact</a>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+        </div>
+        <div class="footer-column">
+          <h4>Follow</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+      <p class="footer-bottom">
+        © <span id="year"></span> Nostra. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
